@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form 1 English Mid-Term Review</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #111827; /* Dark background for the presentation environment */
+            margin: 0;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        #presentation-wrapper {
+            /* Force 16:9 aspect ratio */
+            aspect-ratio: 16 / 9;
+            width: 100%;
+            max-width: 1920px;
+            max-height: 100vh;
+            background-color: #ffffff;
+            position: relative;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        .slide {
+            display: none;
+            flex-direction: column;
+            width: 100%;
+            height: 100%;
+            padding: 3rem 4rem;
+            animation: fadeIn 0.4s ease-out forwards;
+            overflow-y: auto;
+        }
+
+        .slide.active {
+            display: flex;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Custom scrollbar for text-heavy slides */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8; 
+        }
+
+        /* Editable text focus style */
+        [contenteditable="true"]:focus {
+            outline: 2px dashed #3b82f6;
+            background-color: #eff6ff;
+            border-radius: 4px;
+            padding: 0 4px;
+        }
+
+        /* Reading text formatting */
+        .reading-text p {
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="presentation-wrapper">
+        
+        <!-- ================= SLIDES ================= -->
+        
+        <!-- Slide 1: Title -->
+        <div class="slide items-center justify-center text-center bg-gradient-to-br from-blue-50 to-indigo-100">
+            <h1 class="text-6xl font-bold text-gray-900 mb-6 tracking-tight">Form 1 English Mid-Term Review</h1>
+            <p class="text-3xl text-gray-600 mb-12">Paper 1 Discussion & Answer Scheme</p>
+            <div class="inline-flex items-center gap-3 px-6 py-3 bg-white rounded-full shadow-md text-gray-500 text-xl font-medium">
+                <span>Use</span>
+                <kbd class="px-2 py-1 bg-gray-100 border border-gray-300 rounded-md text-gray-800">←</kbd>
+                <span>and</span>
+                <kbd class="px-2 py-1 bg-gray-100 border border-gray-300 rounded-md text-gray-800">→</kbd>
+                <span>to navigate</span>
+            </div>
+        </div>
+
+        <!-- Slide 2: Part 1 (Q1 & Q2) -->
+        <div class="slide">
+            <h2 class="text-3xl font-bold text-blue-800 mb-6 border-b-2 border-blue-200 pb-2">Part 1: Short Texts (Q1 - Q2)</h2>
+            <div class="grid grid-cols-2 gap-12 h-full">
+                <!-- Q1 -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="bg-white p-4 border rounded-lg mb-6 text-xl">
+                            <p><strong>Aisyah:</strong> Hi! I am Aisyah.</p>
+                            <p><strong>Linda:</strong> Hi! I am Linda.</p>
+                            <p><strong>Aisyah:</strong> Which class are you in?</p>
+                            <p><strong>Linda:</strong> I am in Form 1 Ibnu Sina.</p>
+                            <p><strong>Aisyah:</strong> Where do you live?</p>
+                            <p><strong>Linda:</strong> ?</p>
+                        </div>
+                        <p class="text-xl font-semibold mb-4">1. Which of the sentence below is a possible response to Aisyah's question?</p>
+                        <div class="mcq-options text-xl space-y-3" data-correct="C">
+                            <div class="option p-3 border rounded-lg bg-white transition-colors" data-opt="A">A. She walks to school every day.</div>
+                            <div class="option p-3 border rounded-lg bg-white transition-colors" data-opt="B">B. Her favourite food is Chicken Rice.</div>
+                            <div class="option p-3 border rounded-lg bg-white transition-colors" data-opt="C">C. I live at No. 18, Jalan Sentosa, Masai Johor.</div>
+                        </div>
+                    </div>
+                    <button class="mt-6 bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-lg w-full transition-colors text-xl" onclick="revealMCQ(this)">Reveal Answer</button>
+                </div>
+
+                <!-- Q2 -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="bg-white p-4 border rounded-lg mb-6 text-xl text-center">
+                            <h3 class="font-bold text-2xl mb-2 text-red-600">Protect Your Privacy:</h3>
+                            <p>Be cautious about sharing personal information such as your address, phone number, and financial details. Use privacy settings to control who can see your posts and profile.</p>
+                        </div>
+                        <p class="text-xl font-semibold mb-4">2. What is one way to control who can see your posts and profile on social networking sites?</p>
+                        <div class="mcq-options text-xl space-y-3" data-correct="C">
+                            <div class="option p-3 border rounded-lg bg-white transition-colors" data-opt="A">A. Ignore friend requests</div>
+                            <div class="option p-3 border rounded-lg bg-white transition-colors" data-opt="B">B. Share your password</div>
+                            <div class="option p-3 border rounded-lg bg-white transition-colors" data-opt="C">C. Use privacy settings</div>
+                        </div>
+                    </div>
+                    <button class="mt-6 bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-lg w-full transition-colors text-xl" onclick="revealMCQ(this)">Reveal Answer</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3: Part 1 (Q3 & Q4) -->
+        <div class="slide">
+            <h2 class="text-3xl font-bold text-blue-800 mb-6 border-b-2 border-blue-200 pb-2">Part 1: Short Texts (Q3 - Q4)</h2>
+            <div class="grid grid-cols-2 gap-12 h-full">
+                <!-- Q3 -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="bg-white p-4 border rounded-lg mb-6 text-lg text-center">
+                            <h3 class="font-bold text-2xl mb-2">You're Invited!</h3>
+                            <p class="font-semibold text-blue-700">Annual Inter-School Sports Competition!</p>
+                            <p><strong>Date:</strong> October 25, 2024 &nbsp;|&nbsp; <strong>Time:</strong> 9:00 AM - 4:00 PM</p>
+                            <p><strong>Location:</strong> Ipoh Stadium</p>
+                            <p class="mt-2 text-sm text-gray-600">Come and cheer for your favorite teams as they compete in various sports, including football, basketball, and track events.</p>
+                        </div>
+                        <p class="text-xl font-semibold mb-4">3. Which of the following sports is NOT mentioned as part of the events?</p>
+                        <div class="mcq-options text-xl space-y-3" data-correct="B">
+                            <div class="option p-3 border rounded-lg bg-white transition-colors" data-opt="A">A. Football</div>
+                            <div class="option p-3 border rounded-lg bg-white transition-colors" data-opt="B">B. Volleyball</div>
+                            <div class="option p-3 border rounded-lg bg-white transition-colors" data-opt="C">C. Basketball</div>
+                        </div>
+                    </div>
+                    <button class="mt-6 bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-lg w-full transition-colors text-xl" onclick="revealMCQ(this)">Reveal Answer</button>
+                </div>
+
+                <!-- Q4 -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="bg-white p-4 border rounded-lg mb-6 text-sm flex justify-around">
+                            <div class="text-center">
+                                <h4 class="font-bold border-b mb-2">Teenage Girls (Hours)</h4>
+                                <ul class="text-left space-y-1">
+                                    <li>Talking: 38</li>
+                                    <li>Sleeping: 24</li>
+                                    <li>Homework: 14</li>
+                                    <li>Housework: 26</li>
+                                </ul>
+                            </div>
+                            <div class="text-center border-l pl-4">
+                                <h4 class="font-bold border-b mb-2">Teenage Boys (Hours)</h4>
+                                <ul class="text-left space-y-1">
+                                    <li>Talking: 36</li>
+                                    <li>Sleeping: 24</li>
+                                    <li>Homework: 32</li>
+                                    <li>Housework: 6</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <p class="text-xl font-semibold mb-4">4. From the graph/data above, we observe that:</p>
+                        <div class="mcq-options text-lg space-y-2" data-correct="C">
+                            <div class="option p-2 border rounded-lg bg-white transition-colors" data-opt="A">A. Teenage girls and boys spend the least time talking to friends.</div>
+                            <div class="option p-2 border rounded-lg bg-white transition-colors" data-opt="B">B. Teenage girls and boys spend the same amount of time sleeping.</div>
+                            <div class="option p-2 border rounded-lg bg-white transition-colors" data-opt="C">C. Teenage girls and boys spend more time helping out with the housework than doing homework.</div>
+                        </div>
+                    </div>
+                    <button class="mt-6 bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-lg w-full transition-colors text-xl" onclick="revealMCQ(this)">Reveal Answer</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4: Part 1 (Q5 & Q6) -->
+        <div class="slide">
+            <h2 class="text-3xl font-bold text-blue-800 mb-6 border-b-2 border-blue-200 pb-2">Part 1: Short Texts (Q5 - Q6)</h2>
+            <div class="grid grid-cols-2 gap-12 h-full">
+                <!-- Q5 -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="bg-white p-4 border rounded-lg mb-6 text-lg flex">
+                            <div class="w-1/2 border-r pr-2">
+                                <h4 class="font-bold text-green-600">Do</h4>
+                                <ul class="list-disc pl-5 text-sm">
+                                    <li>Buy your tickets early</li>
+                                    <li>Turn off cell phones</li>
+                                    <li>Dress appropriately</li>
+                                </ul>
+                            </div>
+                            <div class="w-1/2 pl-4">
+                                <h4 class="font-bold text-red-600">Don't</h4>
+                                <ul class="list-disc pl-5 text-sm">
+                                    <li>Talk loudly</li>
+                                    <li>Touch the things on display</li>
+                                    <li>Keep your camera flash on</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <p class="text-xl font-semibold mb-4">5. You would most likely see the sign above when visiting a...</p>
+                        <div class="mcq-options text-xl space-y-3" data-correct="B">
+                            <div class="option p-3 border rounded-lg bg-white transition-colors" data-opt="A">A. festival</div>
+                            <div class="option p-3 border rounded-lg bg-white transition-colors" data-opt="B">B. museum</div>
+                            <div class="option p-3 border rounded-lg bg-white transition-colors" data-opt="C">C. friend's house</div>
+                        </div>
+                    </div>
+                    <button class="mt-6 bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-lg w-full transition-colors text-xl" onclick="revealMCQ(this)">Reveal Answer</button>
+                </div>
+
+                <!-- Q6 -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="bg-white p-4 border rounded-lg mb-6 text-xl">
+                            <h3 class="font-bold mb-2">HARMONICA</h3>
+                            <p class="text-lg">Harmonica is probably the easiest instrument to play. It is inexpensive, sound fantastic right from the start and completely portable, carry it wherever you go. There are generally three basic types...</p>
+                        </div>
+                        <p class="text-xl font-semibold mb-4">6. Aidil is advised to learn Harmonica due to budget; because it is...</p>
+                        <div class="mcq-options text-xl space-y-3" data-correct="A">
+                            <div class="option p-3 border rounded-lg bg-white transition-colors" data-opt="A">A. affordable and simple to learn</div>
+                            <div class="option p-3 border rounded-lg bg-white transition-colors" data-opt="B">B. portable with three basic types</div>
+                            <div class="option p-3 border rounded-lg bg-white transition-colors" data-opt="C">C. has a fantastic sound</div>
+                        </div>
+                    </div>
+                    <button class="mt-6 bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-lg w-full transition-colors text-xl" onclick="revealMCQ(this)">Reveal Answer</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: Part 1 (Q7 & Q8) -->
+        <div class="slide">
+            <h2 class="text-3xl font-bold text-blue-800 mb-6 border-b-2 border-blue-200 pb-2">Part 1: Short Texts (Q7 - Q8)</h2>
+            <div class="grid grid-cols-2 gap-12 h-full">
+                <!-- Q7 -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="bg-white p-4 border rounded-lg mb-6 text-xl text-center">
+                            <h3 class="font-bold text-2xl mb-2 text-purple-600">Family Movie Night Just Got Better!</h3>
+                            <p class="text-lg">Gather the family for endless entertainment with our extensive library of kids' shows. Enjoy family-friendly options that everyone will love.</p>
+                            <p class="font-bold mt-2">Join Streamix today!</p>
+                        </div>
+                        <p class="text-xl font-semibold mb-4">7. What type of content is highlighted in the advertisement?</p>
+                        <div class="mcq-options text-xl space-y-3" data-correct="C">
+                            <div class="option p-3 border rounded-lg bg-white transition-colors" data-opt="A">A. Reality TV</div>
+                            <div class="option p-3 border rounded-lg bg-white transition-colors" data-opt="B">B. Educational programs</div>
+                            <div class="option p-3 border rounded-lg bg-white transition-colors" data-opt="C">C. Family-friendly shows</div>
+                        </div>
+                    </div>
+                    <button class="mt-6 bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-lg w-full transition-colors text-xl" onclick="revealMCQ(this)">Reveal Answer</button>
+                </div>
+
+                <!-- Q8 -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="bg-white p-2 border rounded-lg mb-6 text-sm">
+                            <table class="w-full text-left border-collapse">
+                                <tr class="bg-gray-100"><th class="p-2 border">Hotel</th><th class="p-2 border">Facilities</th></tr>
+                                <tr><td class="p-2 border font-bold">Pertama</td><td class="p-2 border">Kids pool, baby sitting, grocery store</td></tr>
+                                <tr><td class="p-2 border font-bold">Great One</td><td class="p-2 border">Wi-Fi, pool, fitness centre, free spa vouchers</td></tr>
+                                <tr><td class="p-2 border font-bold">Grand Horizon</td><td class="p-2 border">Paid Wi-Fi, Gym, family rooms</td></tr>
+                            </table>
+                        </div>
+                        <p class="text-lg font-semibold mb-2">8. Encik Ahmad needs a hotel for his family; considering activities and spa facilities. Which one is suitable?</p>
+                        <div class="text-sm italic text-gray-500 mb-2">*Note: Scheme states A, but text implies Great One (B) has spa. Following scheme:*</div>
+                        <div class="mcq-options text-xl space-y-2" data-correct="B">
+                            <div class="option p-3 border rounded-lg bg-white transition-colors" data-opt="A">A. Pertama Hotel</div>
+                            <div class="option p-3 border rounded-lg bg-white transition-colors" data-opt="B">B. Great One Hotel</div>
+                            <div class="option p-3 border rounded-lg bg-white transition-colors" data-opt="C">C. Grand Horizon Hotel</div>
+                        </div>
+                    </div>
+                    <button class="mt-6 bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-lg w-full transition-colors text-xl" onclick="revealMCQ(this)">Reveal Answer</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 6: Part 2 Error Correction P1 -->
+        <div class="slide">
+            <h2 class="text-3xl font-bold text-blue-800 mb-6 border-b-2 border-blue-200 pb-2">Part 2: Error Correction (Q9 - Q11)</h2>
+            <div class="bg-yellow-50 p-8 rounded-xl shadow-sm text-3xl leading-relaxed text-gray-800 h-full border border-yellow-200">
+                <p class="mb-8 font-bold text-2xl text-gray-500">Read the text below and correct the underlined errors. Click the '?' to reveal the editable answer box.</p>
+                
+                <p class="mb-8">
+                    <strong>BEING A TEENAGER</strong>
+                </p>
+                <p class="mb-8">
+                    Being a teenager is a phase filled with so (0) <span class="line-through text-red-500 font-medium">much</span> <span class="inline-ans text-green-700 font-bold" data-ans="many"></span> emotions, experiences, and challenges. It is a time when we are <span class="bg-yellow-200 px-2 rounded">(9)</span> <span class="line-through text-red-500 font-medium">transitioned</span> <span class="inline-ans" data-ans="transitioning"></span> from childhood to adulthood, trying to find our place in the world and figuring out who we are as individuals.
+                </p>
+                <p>
+                    In my childhood, I was a happy-go-lucky kid. I constantly <span class="bg-yellow-200 px-2 rounded">(10)</span> <span class="line-through text-red-500 font-medium">plays</span> <span class="inline-ans" data-ans="played"></span> with friends without any worries about anything. During my teenage years, I went through changes - physically, mentally, and most of all emotionally. The changes I was going through <span class="bg-yellow-200 px-2 rounded">(11)</span> <span class="line-through text-red-500 font-medium">make</span> <span class="inline-ans" data-ans="made"></span> me a better person.
+                </p>
+            </div>
+        </div>
+
+        <!-- Slide 7: Part 2 Error Correction P2 -->
+        <div class="slide">
+            <h2 class="text-3xl font-bold text-blue-800 mb-6 border-b-2 border-blue-200 pb-2">Part 2: Error Correction (Q12 - Q16)</h2>
+            <div class="bg-yellow-50 p-8 rounded-xl shadow-sm text-3xl leading-relaxed text-gray-800 h-full border border-yellow-200">
+                <p>
+                    As a teenager, I gained a lot of freedom. I <span class="bg-yellow-200 px-2 rounded">(12)</span> <span class="line-through text-red-500 font-medium">am</span> <span class="inline-ans" data-ans="was"></span> creating good memories that I treasure in my adult life. I was able to stay up longer during the weekends and went to the movies with my friends. The freedom that my parents gave me, <span class="bg-yellow-200 px-2 rounded">(13)</span> <span class="line-through text-red-500 font-medium">comes</span> <span class="inline-ans" data-ans="came"></span> with greater responsibilities. I understood the value of trust that my parents had entrusted me with. How <span class="bg-yellow-200 px-2 rounded">(14)</span> <span class="line-through text-red-500 font-medium">does</span> <span class="inline-ans" data-ans="did"></span> I survive? It wasn't smooth sailing. I had my equal share of problems. Despite that, I <span class="bg-yellow-200 px-2 rounded">(15)</span> <span class="line-through text-red-500 font-medium">considering</span> <span class="inline-ans" data-ans="consider"></span> my teenage life as the best years of my life and wish it <span class="bg-yellow-200 px-2 rounded">(16)</span> <span class="line-through text-red-500 font-medium">don't</span> <span class="inline-ans" data-ans="didn't"></span> end.
+                </p>
+            </div>
+        </div>
+
+        <!-- Slide 8: Part 3 Info Transfer -->
+        <div class="slide">
+            <h2 class="text-3xl font-bold text-blue-800 mb-6 border-b-2 border-blue-200 pb-2">Part 3: Information Transfer (Q17 - Q21)</h2>
+            <div class="grid grid-cols-2 gap-8 h-full">
+                <!-- Text -->
+                <div class="reading-text text-xl bg-gray-50 p-6 rounded-xl border">
+                    <h3 class="font-bold text-2xl mb-4 text-gray-800">Cultural Festivals</h3>
+                    <p>A cultural festival is an event that celebrates the <strong>cultural heritage and traditions</strong> of a particular community or region. These festivals typically include <strong>traditional music</strong>, <strong>dance</strong> and <strong>food</strong>.</p>
+                    <p>Some well-known cultural festivals include <strong>Oktoberfest</strong> in Germany, Carnival in Brazil, Diwali in India, and Chinese New Year in China.</p>
+                </div>
+                <!-- Table -->
+                <div class="bg-white p-6 rounded-xl border shadow-sm">
+                    <table class="w-full text-left border-collapse text-xl">
+                        <tbody>
+                            <tr class="bg-blue-50">
+                                <th colspan="2" class="border p-3 text-center font-bold text-2xl text-blue-800">Cultural Festivals</th>
+                            </tr>
+                            <tr>
+                                <td class="border p-3 font-semibold w-1/2">Meaning of cultural festival</td>
+                                <td class="border p-3">17. Celebration of <span class="inline-ans block mt-2" data-ans="cultural heritage and traditions"></span></td>
+                            </tr>
+                            <tr>
+                                <td class="border p-3 font-semibold align-top" rowspan="3">3 elements found in every cultural festival</td>
+                                <td class="border p-3">18. <span class="inline-ans block mt-1" data-ans="traditional music"></span></td>
+                            </tr>
+                            <tr>
+                                <td class="border p-3">19. <span class="inline-ans block mt-1" data-ans="dance"></span></td>
+                            </tr>
+                            <tr>
+                                <td class="border p-3">20. <span class="inline-ans block mt-1" data-ans="food"></span></td>
+                            </tr>
+                            <tr>
+                                <td class="border p-3 font-semibold">A well-known cultural festival celebrated in Germany</td>
+                                <td class="border p-3">21. <span class="inline-ans block mt-2" data-ans="Oktoberfest"></span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 9: Part 3 Info Transfer P2 -->
+        <div class="slide">
+            <h2 class="text-3xl font-bold text-blue-800 mb-6 border-b-2 border-blue-200 pb-2">Part 3: Information Transfer (Q22 - Q24)</h2>
+            <div class="grid grid-cols-2 gap-8 h-full">
+                <!-- Text -->
+                <div class="reading-text text-xl bg-gray-50 p-6 rounded-xl border">
+                    <p>Attending cultural festivals is a great way to gain a deeper understanding of the <strong>different cultures</strong> and learn about <strong>their way of life</strong>. When attending cultural festivals in different countries, it is important to be respectful of local customs and traditions.</p>
+                    <p>...There are several resources you can use to find information... You can also search for specific festivals online or through social media, or <strong>ask the locals</strong> for recommendations when you arrive at a new destination.</p>
+                </div>
+                <!-- Table -->
+                <div class="bg-white p-6 rounded-xl border shadow-sm">
+                    <table class="w-full text-left border-collapse text-xl">
+                        <tbody>
+                            <tr>
+                                <td class="border p-3 font-semibold w-1/2 align-top" rowspan="2">Benefits of attending cultural festivals</td>
+                                <td class="border p-3">Greater awareness of the<br>22. <span class="inline-ans block mt-2" data-ans="different cultures"></span></td>
+                            </tr>
+                            <tr>
+                                <td class="border p-3">Learn and discover<br>23. <span class="inline-ans block mt-2" data-ans="their way of life"></span></td>
+                            </tr>
+                            <tr>
+                                <td class="border p-3 font-semibold">One way to get information regarding the cultural festival when you are in a certain country</td>
+                                <td class="border p-3">24. <span class="inline-ans block mt-2" data-ans="ask the locals / asking the locals"></span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 10: Part 4 Reading Text -->
+        <div class="slide">
+            <h2 class="text-3xl font-bold text-blue-800 mb-6 border-b-2 border-blue-200 pb-2">Part 4: Reading Comprehension</h2>
+            <div class="bg-gray-50 p-8 rounded-xl border shadow-sm reading-text text-2xl h-full">
+                <h3 class="font-bold text-3xl mb-6 text-center text-gray-800">Cancun Underwater Museum of Art, Mexico</h3>
+                <p>The Cancun Underwater Museum or Museo Subacuático de Arte (M.U.S.A.) in Mexico prides itself as being the <strong>biggest underwater museum</strong> in the world. MUSA is an innovative project designed to counteract the effects of climate change on our oceans and reef systems.</p>
+                <p>Located near the island of Isla Mujeres and the coast of Punta Nizuc in Cancún off the coast of Mexico, the underwater museum features over 500 permanent life-size sculptures created by <strong>British</strong> sculptor Jason deCaires Taylor. It was formally opened to the public on <strong>November 26, 2010</strong>.</p>
+                <p>The museum is divided into two galleries. Salon Machones is eight metres deep and suitable for both divers and snorkelers. Salon Nizuc is four metres deep and only permitted for snorkelling. Visitors to the marine park now divide their time between <strong>the museum and the natural reef</strong>, providing significant rest for natural overstressed areas.</p>
+            </div>
+        </div>
+
+        <!-- Slide 11: Part 4 True/False -->
+        <div class="slide">
+            <h2 class="text-3xl font-bold text-blue-800 mb-6 border-b-2 border-blue-200 pb-2">Part 4: True or False (Q25 - Q28)</h2>
+            <div class="bg-white p-8 rounded-xl border shadow-sm h-full">
+                <table class="w-full text-left border-collapse text-2xl">
+                    <tbody>
+                        <tr class="bg-gray-100">
+                            <th class="border p-4 w-16 text-center">No.</th>
+                            <th class="border p-4">Statement</th>
+                            <th class="border p-4 w-48 text-center">True / False</th>
+                        </tr>
+                        <tr>
+                            <td class="border p-4 text-center font-bold text-gray-500">25</td>
+                            <td class="border p-4">M.U.S.A. is the acronym for Cancun Underwater Museum or Museo Subacuático de Arte.</td>
+                            <td class="border p-4 text-center"><span class="inline-ans" data-ans="True / T"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="border p-4 text-center font-bold text-gray-500">26</td>
+                            <td class="border p-4">The museum is located within Mexico City Island.</td>
+                            <td class="border p-4 text-center"><span class="inline-ans" data-ans="False / F"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="border p-4 text-center font-bold text-gray-500">27</td>
+                            <td class="border p-4">There a total of 500 life size sculptures on display.</td>
+                            <td class="border p-4 text-center"><span class="inline-ans" data-ans="True / T"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="border p-4 text-center font-bold text-gray-500">28</td>
+                            <td class="border p-4">The Salon Machones is four metres deep and suitable for both divers and snorkelers.</td>
+                            <td class="border p-4 text-center"><span class="inline-ans" data-ans="False / F"></span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Slide 12: Part 4 Short Answer -->
+        <div class="slide">
+            <h2 class="text-3xl font-bold text-blue-800 mb-6 border-b-2 border-blue-200 pb-2">Part 4: Short Answer (Q29 - Q32)</h2>
+            <div class="bg-white p-8 rounded-xl border shadow-sm h-full space-y-8 text-2xl">
+                <div class="flex flex-col gap-3">
+                    <p><strong>29.</strong> M.U.S.A. is considered as the world's <span class="inline-ans" data-ans="biggest underwater museum"></span>.</p>
+                </div>
+                <div class="flex flex-col gap-3">
+                    <p><strong>30.</strong> The nationality of the sculptor is <span class="inline-ans" data-ans="British"></span>.</p>
+                </div>
+                <div class="flex flex-col gap-3">
+                    <p><strong>31.</strong> Visitors were first allowed to view the sculptors on <span class="inline-ans" data-ans="November 26, 2010"></span>.</p>
+                </div>
+                <div class="flex flex-col gap-3 leading-relaxed">
+                    <p><strong>32.</strong> Alternating the visitors time between <span class="inline-ans" data-ans="the museum and the natural reef"></span> provided the tourists attraction a much-needed rest.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 13: Part 5 Gapped Text 1 -->
+        <div class="slide">
+            <h2 class="text-3xl font-bold text-blue-800 mb-6 border-b-2 border-blue-200 pb-2">Part 5: Gapped Text (Q33 - Q36)</h2>
+            <div class="grid grid-cols-12 gap-8 h-full">
+                <!-- Passage -->
+                <div class="col-span-7 bg-gray-50 p-6 rounded-xl border reading-text text-xl shadow-inner overflow-y-auto">
+                    <h3 class="font-bold text-2xl mb-4 text-center">Jordan Romero</h3>
+                    <p>Jordan Romero is an American mountain climber. At the age of 9, he made it his lifelong goal to conquer all of the seven peaks. <strong>[33 <span class="inline-ans" data-ans="C"></span>]</strong> He started his mountain climbing journey by training non-stop when he was 9 years old. <strong>[34 <span class="inline-ans" data-ans="A"></span>]</strong> He then set his sight at conquering Mount Everest.</p>
+                    <p>At just 13 years old, Jordan reached the peak of Mount Everest. This made him the youngest person to arrive at the summit. In December 2011, he reached another milestone achievement. <strong>[35 <span class="inline-ans" data-ans="D"></span>]</strong> He then went on to write a book, 'No Summit Out of Sight'. In this book, he shared his experiences of preparing for the climbs and the dangers and thrills of the ascents. <strong>[36 <span class="inline-ans" data-ans="B"></span>]</strong></p>
+                </div>
+                <!-- Options -->
+                <div class="col-span-5 flex flex-col gap-4 text-lg">
+                    <div class="p-4 border-2 border-gray-300 rounded-lg bg-white shadow-sm hover:border-blue-400 transition-colors">
+                        <strong>A</strong> After a year of setting his mind on conquering all seven mountains, Jordan started his adventures by climbing the dormant volcano, Mount Kilimanjaro.
+                    </div>
+                    <div class="p-4 border-2 border-gray-300 rounded-lg bg-white shadow-sm hover:border-blue-400 transition-colors">
+                        <strong>B</strong> He even included about the physical and emotional endurance needed for his goals.
+                    </div>
+                    <div class="p-4 border-2 border-gray-300 rounded-lg bg-white shadow-sm hover:border-blue-400 transition-colors">
+                        <strong>C</strong> At Jordan's age, not many children have such ambition.
+                    </div>
+                    <div class="p-4 border-2 border-gray-300 rounded-lg bg-white shadow-sm hover:border-blue-400 transition-colors">
+                        <strong>D</strong> He became the youngest person to conquer most of the peaks of the Seven Summits.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 14: Part 5 Gapped Text 2 -->
+        <div class="slide">
+            <h2 class="text-3xl font-bold text-blue-800 mb-6 border-b-2 border-blue-200 pb-2">Part 5: Gapped Text (Q37 - Q40)</h2>
+            <div class="grid grid-cols-12 gap-8 h-full">
+                <!-- Passage -->
+                <div class="col-span-7 bg-gray-50 p-6 rounded-xl border reading-text text-xl shadow-inner overflow-y-auto">
+                    <h3 class="font-bold text-2xl mb-4 text-center">Talent Search</h3>
+                    <p>This year the class of Form 1 Smart decided to do a project which would be educational and fun at the same time. We came up with the idea of making a talent show. <strong>[37 <span class="inline-ans" data-ans="D"></span>]</strong> She gave us a task which was to find our talent... Because of that the show was almost cancelled. <strong>[38 <span class="inline-ans" data-ans="B"></span>]</strong></p>
+                    <p>After the June Holiday we all came back motivated... At the beginning nobody came to watch but then people from activity groups came to assist in the rehearsals. They thought we were great. <strong>[39 <span class="inline-ans" data-ans="C"></span>]</strong> A few days later came the D-day and it was a success. More than sixty people attended our show... Personally, I felt great. <strong>[40 <span class="inline-ans" data-ans="A"></span>]</strong> All in all, we had an amazing experience.</p>
+                </div>
+                <!-- Options -->
+                <div class="col-span-5 flex flex-col gap-4 text-lg">
+                    <div class="p-4 border-2 border-gray-300 rounded-lg bg-white shadow-sm hover:border-blue-400 transition-colors">
+                        <strong>A</strong> At the end of the show, the school headmaster came to us and told us it was such an amazing performance.
+                    </div>
+                    <div class="p-4 border-2 border-gray-300 rounded-lg bg-white shadow-sm hover:border-blue-400 transition-colors">
+                        <strong>B</strong> Our teacher, Madam Maslina advised us and not to give up.
+                    </div>
+                    <div class="p-4 border-2 border-gray-300 rounded-lg bg-white shadow-sm hover:border-blue-400 transition-colors">
+                        <strong>C</strong> The compliments boosted our confidence.
+                    </div>
+                    <div class="p-4 border-2 border-gray-300 rounded-lg bg-white shadow-sm hover:border-blue-400 transition-colors">
+                        <strong>D</strong> First our English teacher introduced us to the idea and everyone accepted it.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 15: End -->
+        <div class="slide items-center justify-center text-center bg-gradient-to-tr from-green-50 to-blue-50">
+            <h1 class="text-6xl font-bold text-gray-900 mb-6">End of Review</h1>
+            <p class="text-3xl text-gray-600">Great job navigating through the paper!</p>
+        </div>
+
+        <!-- ================= CONTROLS ================= -->
+        <div class="absolute bottom-0 left-0 w-full p-4 flex justify-between items-center bg-white border-t border-gray-200">
+            <button onclick="prevSlide()" class="px-6 py-2 bg-gray-200 hover:bg-gray-300 text-gray-800 font-semibold rounded transition-colors text-lg">
+                &larr; Previous
+            </button>
+            <div class="text-gray-500 font-medium text-lg">
+                Slide <span id="slide-current">1</span> of <span id="slide-total">15</span>
+            </div>
+            <button onclick="nextSlide()" class="px-6 py-2 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded transition-colors text-lg">
+                Next &rarr;
+            </button>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="absolute top-0 left-0 w-full h-1.5 bg-gray-200">
+            <div id="progress-bar" class="h-full bg-blue-600 transition-all duration-300" style="width: 0%"></div>
+        </div>
+
+    </div>
+
+    <!-- ================= JAVASCRIPT ================= -->
+    <script>
+        // 1. Initialize Interactive Inline Answers
+        document.addEventListener('DOMContentLoaded', () => {
+            const inlineAnsElements = document.querySelectorAll('.inline-ans');
+            
+            inlineAnsElements.forEach(el => {
+                const answerText = el.getAttribute('data-ans');
+                el.innerHTML = `
+                    <span class="inline-flex items-center gap-2 mx-1 relative align-middle group">
+                        <button onclick="revealInline(this)" class="reveal-btn bg-blue-100 hover:bg-blue-200 text-blue-800 text-lg font-bold px-4 py-1 rounded-lg border border-blue-300 transition-colors shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500">?</button>
+                        <span contenteditable="true" spellcheck="false" class="actual-ans hidden bg-green-50 text-green-800 font-bold border-2 border-green-500 rounded px-3 py-1 outline-none min-w-[50px] shadow-sm transition-all">${answerText}</span>
+                    </span>
+                `;
+            });
+            
+            initSlides();
+        });
+
+        // Toggle Inline Answer Visibility and Focus
+        function revealInline(btnElement) {
+            const container = btnElement.parentElement;
+            const answerEl = container.querySelector('.actual-ans');
+            
+            btnElement.classList.add('hidden');
+            answerEl.classList.remove('hidden');
+            
+            // Auto focus so teacher can start typing/editing immediately
+            setTimeout(() => {
+                answerEl.focus();
+                // Move cursor to the end
+                if (typeof window.getSelection !== "undefined" && typeof document.createRange !== "undefined") {
+                    const range = document.createRange();
+                    range.selectNodeContents(answerEl);
+                    range.collapse(false);
+                    const sel = window.getSelection();
+                    sel.removeAllRanges();
+                    sel.addRange(range);
+                }
+            }, 50);
+        }
+
+        // MCQ Logic
+        function revealMCQ(btn) {
+            const container = btn.parentElement.querySelector('.mcq-options');
+            const correctOpt = container.getAttribute('data-correct');
+            const options = container.querySelectorAll('.option');
+            
+            options.forEach(opt => {
+                if (opt.getAttribute('data-opt') === correctOpt) {
+                    opt.classList.remove('bg-white');
+                    opt.classList.add('bg-green-100', 'border-green-500', 'font-bold', 'text-green-800', 'shadow-md');
+                    if (!opt.innerHTML.includes('✅')) {
+                        opt.innerHTML += ' <span class="float-right">✅ Correct</span>';
+                    }
+                } else {
+                    opt.classList.add('opacity-40', 'bg-gray-100');
+                }
+            });
+            
+            // Hide the button after revealing
+            btn.classList.add('hidden');
+        }
+
+        // Slide Navigation Logic
+        let currentSlideIndex = 0;
+        let slides = [];
+
+        function initSlides() {
+            slides = document.querySelectorAll('.slide');
+            document.getElementById('slide-total').innerText = slides.length;
+            showSlide(0);
+        }
+
+        function showSlide(index) {
+            if (index < 0) index = 0;
+            if (index >= slides.length) index = slides.length - 1;
+            
+            slides.forEach((slide, i) => {
+                if (i === index) {
+                    slide.classList.add('active');
+                } else {
+                    slide.classList.remove('active');
+                }
+            });
+            
+            currentSlideIndex = index;
+            document.getElementById('slide-current').innerText = currentSlideIndex + 1;
+            
+            // Update Progress Bar
+            const progress = ((currentSlideIndex + 1) / slides.length) * 100;
+            document.getElementById('progress-bar').style.width = `${progress}%`;
+        }
+
+        function nextSlide() {
+            showSlide(currentSlideIndex + 1);
+        }
+
+        function prevSlide() {
+            showSlide(currentSlideIndex - 1);
+        }
+
+        // Keyboard Navigation
+        document.addEventListener('keydown', (e) => {
+            // Only trigger if not typing inside an editable field
+            if (e.target.isContentEditable) return;
+            
+            if (e.key === 'ArrowRight' || e.key === 'Space') {
+                nextSlide();
+            } else if (e.key === 'ArrowLeft') {
+                prevSlide();
+            }
+        });
+    </script>
+</body>
+</html>
